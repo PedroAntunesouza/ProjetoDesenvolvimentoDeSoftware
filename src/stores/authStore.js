@@ -9,6 +9,7 @@ export const useAuthStore = defineStore('auth', {
   }),
   actions: {
     setUser(user) {
+      this.user = user
     },
     setAuthReady() {
       this.authIsReady = true
